@@ -24,5 +24,8 @@ fun Application.configureRouting(contractController: ContractController) {
         get("/contract/{clientId}") {
             contractController.getContracts(call)
         }
+        patch("/signPersonalAgreementContract/{id}") {
+            contractController.signPersonalAgreementContract(call)
+        }
     }
 }

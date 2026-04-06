@@ -5,5 +5,6 @@ import kotlinx.serialization.Serializable
 @Serializable
 data class Contract(
     val id: String,
-    val clientId: String
+    val clientId: String,
+    var signed: Boolean
 )
